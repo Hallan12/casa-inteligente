@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa Inteligente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Casa Inteligente</h1>
+        <p>
+            Controle todos os seus dispositivos em um 
+            só lugar.
+        </p>
+    </header>
+    <main>
+        <!-- SALA -->
+        <section class="comodos-section">
+            <h2 class="titulo-section">Sala</h2>
+            <div class="dispositivo-flex">
+                <!-- LAMPADA DA SALA -->
+                <div class="dispositivo-card" data-type="lampada">
+                    <div>
+                        <p>💡</p>
+                        <label for="">
+                            <input type="checkbox" class="dispositivo-slider" id="lamp-sala">
+                            <span class="slider"></span>
+                        </label>
+                    </div> 
+                <h3 class="dispositivo-title">Lâmpada da Sala</h3>
+                <h3 class="dispositivo-status" id="lamp-sala-texto" >Desligada</h3>  
+                </div>
+                <!-- CORTINA DA SALA -->
+                <div class="dispositivo-card" data-type="cortina">
+                    <div>
+                        <p>🪟</p>
+                        <label for="">
+                            <input type="checkbox" class="dispositivo-slider" id="cort-sala">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <h3 class="dispositivo-title">Cortina</h3>
+                    <h3 class="dispositivo-status" id="cortin-sala-texto">Fechada</h3>
+                </div>
+                <!-- PORTA -->
+                <div class="dispositivo-card" data-type="porta">
+                    <div>
+                        <p>🚪</p>
+                        <label for="">
+                            <input type="checkbox" class="dispositivo-slider" id="port-sala">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <h3 class="dispositivo-title">Porta</h3>
+                    <h3 class="dispositivo-status"  id="pt-sala-texto">Fechada</h3>
+                </div>
+            </div>
+        </section>
+        <!-- COZINHA -->
+        <section class="comodos-section">
+            <h2 class="titulo-section">Cozinha</h2>
+            <div class="dispositivo-flex">
+                <!-- LÂMPADA COZINHA -->
+                <div class="dispositivo-card" data-type="lampada">
+                    <div>
+                        <p>💡</p>
+                        <label for="">
+                            <input type="checkbox" class="dispositivo-slider" id="lamp-cozinha">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <h3 class="dispositivo-title">Lâmpada Cozinha</h3>
+                    <h3 class="dispositivo-status" id="lp-cozin-texto">Desligada</h3>
+                </div>
+                <!-- EXAUSTOR -->
+                <div class="dispositivo-card" data-type="exaustor">
+                    <div>
+                        <p>🥘</p>
+                        <label>
+                            <input type="checkbox" class="dispositivo-slider" id="exaus-cozinha">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <h3 class="dispositivo-title">Exaustor</h3>
+                    <h3 class="dispositivo-status" id="ext-cozin-texto">Desligado</h3>
+                </div>
+            </div>
+        </section>
+        <!-- VARANDA / GARAGEM -->
+        <section class="comodos-section">
+            <h2 class="titulo-section">Varanda / Garagem</h2>
+            <div class="dispositivo-flex">
+                <!-- ILUMINAÇÃO -->
+                <div class="dispositivo-card" data-type="lampada">
+                    <div>
+                        <p>💡</p>
+                        <label for="">
+                            <input type="checkbox" class="dispositivo-slider" id="lamp-varanda">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <h3 class="dispositivo-title">Iluminação</h3>
+                    <h3 class="dispositivo-status" id="ilu-vg-texto">Desligada</h3>
+                </div>
+                <!-- VARAL -->
+                <div class="dispositivo-card" data-type="varal">
+                    <div>
+                        <p>👕</p>
+                        <label for="">
+                            <input type="checkbox" class="dispositivo-slider" id="var-varanda">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <h3 class="dispositivo-title">Varal</h3>
+                    <h3 class="dispositivo-status" id="varal-vg-texto">Fechado</h3>
+                </div>
+                <!-- PORTÃO -->
+                <div class="dispositivo-card" data-type="portao">
+                    <div>
+                        <p>🚗</p>
+                        <label for="">
+                            <input type="checkbox" class="dispositivo-slider" id="port-varanda">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <h3 class="dispositivo-title">Portão</h3>
+                    <h3 class="dispositivo-status" id="portão-vg-texto" >Fechado</h3>
+                </div>
+                <!-- IRRIGAÇÃO -->
+                <div class="dispositivo-card" data-type="irrigacao">
+                    <div>
+                        <p>🪴</p>
+                        <label for="">
+                            <input type="checkbox" class="dispositivo-slider" id="ir-varanda">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <h3 class="dispositivo-title">Irrigação</h3>
+                    <h3 class="dispositivo-status" id="irri-vg-texto">Desligado</h3>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- importando a biblioteca do MQTT -->
+    <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
